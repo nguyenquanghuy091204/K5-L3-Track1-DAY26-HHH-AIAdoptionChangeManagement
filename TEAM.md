@@ -23,7 +23,9 @@
 
 ### DoMinhHieu-2A202603402
 
-*(Đỗ Minh Hiếu tự điền việc thực tế đã làm, minh chứng và điều đã học trên nhánh `minhiuss` trước khi merge vào `main`.)*
+- **Công việc đã làm** — Dùng Codex hỗ trợ soạn phạm vi W1–W2, quét năm vùng, lập hai giả thuyết và năm câu hỏi phỏng vấn. Kiểm lại số tổng hợp từ các bảng Day 20 và đối chiếu Khối A với Khối B và memo. Chưa có kết quả phỏng vấn.
+- **Minh chứng** — [Dashboard mục 1–2](report/dashboard-v2.md), nhánh `minhiuss`, issue #2. Khi rà A1 → M2/M4 → memo, phát hiện bản thiết kế của Hoàng đã chuyển sang chữa ý ở lớp, còn Khối B và memo trên main vẫn đề xuất thêm câu gợi. Cần đồng bộ can thiệp và phương án dừng trước khi nộp.
+- **Điều đã học** — 88 người không lưu ý giúp khoanh vùng bước cần kiểm tra. Muốn phân biệt thiếu động lực với khó bắt đầu viết, cần hỏi về lần mở Sổ cụ thể. Bốn lượt hỏi video có kỳ quan sát khác nên không thể dùng để giải thích 88 trường hợp này.
 
 ### LeVanHoang-2A202603357
 

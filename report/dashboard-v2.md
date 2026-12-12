@@ -6,11 +6,51 @@
 
 ## 1. Phạm vi và triệu chứng
 
-*(Đỗ Minh Hiếu phụ trách — nhánh `minhiuss`)*
+Học viên AI20K dùng Snoop để tự kiểm tra cách hiểu bài trước khi đến lớp. Học viên quyết định giữ hay sửa ý của mình. Đội Preclass quản lý dữ liệu và duyệt thử nghiệm. Trợ giảng nhận ca cần người kiểm tra.
+
+| Trường | W1 · Viết một ý trong Sổ hiểu bài | W2 · Hỏi Snoop khi xem video |
+|---|---|---|
+| Điểm bắt đầu | Học viên mở tab Sổ hiểu bài. | Học viên gửi câu hỏi tại một mốc video. |
+| Đầu vào | Ý chính và câu hỏi gợi trong bài được giao, đoạn giảng và cách hiểu của học viên. | Câu hỏi của học viên, video được phép xem và vị trí đang học. |
+| Các bước hiện tại | Chọn ý → nghe lại nếu cần → tự viết và lưu → có thể nhờ Snoop nhận xét → tự quyết định sửa. | Snoop trả lời → học viên nghe lại đoạn dẫn nếu có → đối chiếu với câu hỏi, hỏi lại nếu còn vướng. |
+| Đầu ra và điểm kết thúc | Học viên có một ý đã lưu để ôn lại. Lưu được ý là xong bước viết, dù chưa nhờ AI nhận xét. Chất lượng diễn đạt được kiểm riêng. | Một lượt kết thúc khi học viên nhận phản hồi. Chỉ coi là giải đáp đạt yêu cầu khi đúng nội dung, có căn cứ và không lộ đáp án bài chưa nộp. |
+| Ngoài phạm vi | Ôn thẻ cũ, AI viết hộ, chấm điểm chính thức. | Chat bạn học AI, yêu cầu làm hộ quiz, hỗ trợ tài khoản. |
+
+**W1 · Từ mở Sổ đến lưu ý đầu tiên.** Trong kỳ 17–30/11/2026, **25/113 học viên mở Sổ đã lưu ít nhất một ý (22,1%)**. **88/113** không có ý được lưu trong kỳ. Dữ liệu không cho biết họ đã gõ rồi bỏ hay chưa bắt đầu.
+
+**Cách đếm lại M2.** Theo bộ lọc chính Day 20, loại 79/2.115 tài khoản thuộc nhóm `dev`, `labcoach-k3` hoặc `(không ghi)`. Nhóm cuối là giả định lọc, có thể loại nhầm người học thật. Trong cùng kỳ theo giờ Việt Nam, lấy tập người có sự kiện `so_hieu_bai_opened` ở bảng 08, giao với tập người có ý tạo trong kỳ và nội dung không rỗng ở bảng 07 để lấy tử số. Mẫu số là toàn bộ tập mở Sổ. Mỗi người tính một lần dù mở hay viết nhiều lần.
+
+**W2 · Khi nhận phản hồi.** Nhóm đọc tay bốn lượt hỏi về video trong bảng 05 Day 20 (ba lượt ngày 10/11 và một lượt ngày 18/11/2026), ghi nhận Snoop từ chối hoặc chuyển sang quiz khi người học hỏi khái niệm. Một ca là một cặp hỏi–đáp gốc, hỏi lại tính lượt mới. Chỉ xét kênh `video_question` do Snoop trả lời sau cùng bộ lọc tài khoản. Đây là các ca được chọn để xem xét, chưa có mẫu ngẫu nhiên để tính tỷ lệ lỗi.
 
 ## 2. Chẩn đoán năm vùng và nguyên nhân gốc
 
-*(Đỗ Minh Hiếu phụ trách — nhánh `minhiuss`)*
+| Vùng | Nhãn | Tín hiệu quan sát được | Điều còn thiếu |
+|---|---|---|---|
+| Sẵn sàng | Chưa đủ dữ liệu | Có người dùng được cả Sổ và Snoop. | Chưa xác nhận quyền truy cập ở lớp thử và người trực nhận lỗi. |
+| Workflow | Có tín hiệu | W1 mất 88/113 người giữa mở và lưu trong kỳ trên. | Chưa biết họ dừng ở chọn ý, viết hay lưu. |
+| Con người | Chưa đủ dữ liệu | Trong 25 người đã viết cùng kỳ, 16 người có ít nhất một ý được nhờ nhận xét từ hai lần trở lên. | Hành vi của người đã viết không cho biết động lực của 88 người còn lại. |
+| Tin cậy | Có tín hiệu | Bốn ca W2 nêu trên có phản hồi đáng kiểm tra. Phiếu đánh giá theo ngày không chỉ ra câu cụ thể. | Chưa biết tỷ lệ trả lời đạt chuẩn hoặc lỗi nào đã được xử lý qua kênh khác. |
+| Đo lường | Có tín hiệu | Tính được M2 từ sự kiện mở và ý đã lưu. | M1, M3, M4 chưa đo. Không thể suy ra chất lượng từ số lượt dùng. |
+
+### A1 · Người học có thể chưa thấy ích lợi của việc viết trước buổi lớp (W1)
+
+Theo phần rà giao diện công khai của nhóm ngày 12/12/2026, Sổ đã có câu gợi và thông báo không tính điểm, nhưng chưa cho biết ý viết ra sẽ được dùng thế nào trong lớp. Nếu người học thấy việc viết không giúp chuẩn bị cho buổi học, họ có thể bỏ qua ngay cả khi biết cách viết. Tạm chọn **Desire**. Giao diện tháng 12 có thể khác kỳ đo tháng 11 và chưa chắc giống nhau ở mọi lớp.
+
+**Cách phân biệt.** Người học cũng có thể muốn viết nhưng chưa biết một ý đạt yêu cầu trông thế nào. Nếu họ mô tả khó khăn này, thử cho xem một ví dụ ngắn. Nếu họ nêu việc không thấy ích lợi, thử mời họ cho phép trợ giảng chữa ý ẩn danh đầu giờ. Đo lại **M2** trên giao diện hiện tại và theo dõi **M4** để phát hiện viết đối phó. Nếu lời kể phân tán, giữ A1 ở mức giả thuyết và quan sát thêm trước khi chọn can thiệp.
+
+**Phỏng vấn dự kiến ngày 0–10 · chưa có ghi chú thực tế.** Hiếu, Huy và Hoàng mỗi người hỏi một học viên đã mở Sổ nhưng chưa lưu ý. Xin phép trước khi ghi, chỉ tổng hợp vai trò, bối cảnh, bước dừng và lý do do người học tự nêu. Ba trường hợp giúp phân biệt giả thuyết, không dùng để ước lượng tỷ lệ.
+
+1. Lần gần nhất mở Sổ, bạn đang học phần nào và định làm gì?
+2. Bạn thấy gì trên màn hình lúc đó?
+3. Bạn đã làm gì từ lúc mở đến lúc rời Sổ?
+4. Điều gì khiến bạn chuyển sang việc tiếp theo vào lúc ấy?
+5. Sau đó bạn đã xử lý phần kiến thức đó thế nào?
+
+### A2 · Phản hồi sai có thể không đến được người sửa (W2)
+
+Ngày 12/12/2026, nhóm thấy nút trả lời và biểu cảm ở từng tin, còn phiếu đánh giá áp dụng cho cả ngày học. Khi thiếu đường chuyển đúng câu và mốc video cho trợ giảng, một câu lệch có thể bị bỏ qua sau khi người học hỏi lại. Điều này giải thích nguy cơ **lỗi không được sửa**. Bốn ca trên chưa đủ xác định vì sao mô hình trả lời sai hoặc giải thích việc bỏ dở W1.
+
+**Cách phân biệt.** Có thể lớp đã nhận lỗi qua kênh riêng mà giao diện công khai không thể hiện. Ngày 25–30, cùng trợ giảng lần theo một ca thử từ lúc báo đến lúc người học nhận đính chính. Nếu tuyến cũ truy được câu, người nhận và thời hạn, ưu tiên làm rõ cách dùng tuyến đó. Nếu thiếu, thử nút báo theo câu. Chấm độc lập 50 câu gốc chọn ngẫu nhiên cho **M1** và theo dõi báo lỗi đóng đúng hạn bằng **M3**. Tách ca thử khỏi số liệu thật, không có báo lỗi thì M3 không có mẫu.
 
 ## 3. Khối A · Chẩn đoán và can thiệp
 
