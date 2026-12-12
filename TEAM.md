@@ -30,5 +30,5 @@
 ### LeVanHoang-2A202603357
 
 - **Công việc đã làm:** phụ trách phần thiết kế can thiệp: chọn ADKAR và Chuỗi kiểm soát tin cậy, dựng AS-IS/TO-BE cho `W1` và `W2`, ranh giới người–AI, kiểm soát ba thời điểm, tuyến bàn giao và lộ trình 30–60–90. Có dùng Claude Code để soạn và rà bản nháp theo rubric.
-- **Minh chứng:** `report/dashboard-v2.md` mục 3–6, nhánh `levanhoang`.
+- **Minh chứng:** `report/dashboard-v2.md` mục 3–6; commit `0f145b4` và các commit sau trên nhánh `levanhoang`; lượt dùng thử Preclass ở Day 20 (ảnh `work/img/snoop-1.png` trong repo Day 20) làm căn cứ dựng AS-IS `W2`.
 - **Điều đã học:** cùng một triệu chứng có thể đến từ nhiều nguyên nhân, nên cần xác định bậc đang vướng trước khi chọn can thiệp; đường báo lỗi chỉ có tác dụng khi có người nhận và hạn phản hồi.

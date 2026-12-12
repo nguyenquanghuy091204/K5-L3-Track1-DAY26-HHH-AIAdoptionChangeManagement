@@ -54,19 +54,125 @@ Ngày 12/12/2026, nhóm thấy nút trả lời và biểu cảm ở từng tin,
 
 ## 3. Khối A · Chẩn đoán và can thiệp
 
-*(Lê Văn Hoàng phụ trách — đã có bản nháp trên nhánh `levanhoang`, sẽ merge vào `main`)*
+| Mã | Triệu chứng, vùng, workflow | Nguyên nhân gốc và bằng chứng | Framework | Can thiệp chính | Owner và dấu hiệu hoàn thành | Chỉ số |
+|---|---|---|---|---|---|---|
+| `A1` | Người học mở Sổ hiểu bài nhưng không viết ý nào. Vùng Con người, `W1`, bước bắt đầu viết. | **Giả thuyết:** người học chưa thấy lý do để viết, vì ý viết ra không được dùng vào việc gì sau đó. **Căn cứ:** (1) Day 20, 17–30/11/2026, đã lọc tài khoản test: 88/113 người mở Sổ không viết ý nào, nhưng 16/25 người đã viết nhờ Snoop nhận xét từ 2 lần trở lên; (2) giao diện ngày 12/12/2026 đã có câu hỏi gợi và lời mời viết, đồng thời ghi "Không tính vào điểm hay mức nắm vững". **Hạn chế:** log không cho biết lý do dừng; giao diện có thể đã đổi sau kỳ đo. *Chờ phỏng vấn.* | ADKAR, tạm đặt ở bậc Desire | Dùng ý trong Sổ để mở đầu buổi lớp: trợ giảng chọn 3 ý ẩn danh, chữa trong 5 phút. Lời mời viết trong app nói rõ điều này. | Trợ giảng phụ trách lớp và đội sản phẩm *(cần xác nhận)*. Xong khi một buổi lớp đã chữa 3 ý lấy từ Sổ. | `M2`, `M4` |
+| `A2` | Snoop có lúc từ chối nhầm hoặc trả lời sang câu quiz khi người học hỏi khái niệm. Vùng Tin cậy, `W2`, bước nhận câu trả lời. | **Giả thuyết:** người học không có cách báo sai cho từng câu trả lời, nên lỗi không tới được người có thể sửa. **Căn cứ** (Day 20): khi đọc tay, nhóm gặp 4 ca từ chối nhầm hoặc lệch sang quiz; giao diện ngày 12/12/2026 chỉ cho trả lời lại hoặc thả icon ở từng câu; phiếu chấm Trợ giảng AI là theo ngày học, không gắn với câu nào. **Hạn chế:** vài ca chọn để đọc, không phải mẫu ngẫu nhiên, nên chưa biết tỷ lệ. *Chờ đo `M1`.* | Chuỗi kiểm soát tin cậy | Thêm nút "Câu trả lời chưa đúng" để chuyển câu hỏi kèm ngữ cảnh cho trợ giảng. | Trợ giảng trực *(cần xác nhận)*. Xong khi một báo lỗi thử đi trọn từ người học tới trợ giảng và quay lại. | `M1`, `M3` |
+
+`A2` không giải thích việc bỏ dở ở `W1`. Đây là hai vấn đề ở hai workflow, cần đo riêng.
+
+### Framework thay đổi thiết kế thế nào
+
+**ADKAR cho `A1`.** Bản nháp đầu đặt điểm vướng ở Ability và định thêm câu gợi mở. Khi đối chiếu từng bậc với giao diện hiện tại, nhóm thấy app đã hỗ trợ bậc đó, nên đổi can thiệp. Nhóm chưa chấm điểm 1–5 vì chưa có phỏng vấn.
+
+| Bậc | App hiện đã có gì | Còn thiếu gì | Can thiệp nếu phỏng vấn cho thấy vướng ở đây |
+|---|---|---|---|
+| Awareness | Lời mời viết sau đoạn giảng, cuối phần, sau quiz | Chưa rõ người học có để ý không | Giảm còn một lời mời, đặt ở cuối phần |
+| **Desire** | Nói rõ không tính điểm | **Không thấy chỗ nào cho biết ý viết ra sẽ được dùng làm gì** | **Dùng ý trong Sổ để mở đầu buổi lớp** *(đang chọn)* |
+| Knowledge | Câu hỏi gợi cho từng ý; "1–3 câu là đủ" | Không thấy ví dụ một ý đạt yêu cầu | Thêm một ví dụ ngắn |
+| Ability | Nghe lại đoạn giảng; ô viết mở sẵn "Theo mình thì…" | Chưa rõ | Cho bắt đầu bằng một câu điền tiếp |
+| Reinforcement | Snoop nhận xét; nhắc ôn lại | Không có phản hồi từ người thật | Trợ giảng phản hồi ý được chọn ở lớp |
+
+Nhóm chọn Desire vì đây là bậc đứng trước nhất còn thấy thiếu rõ. Nếu phỏng vấn chỉ ra bậc khác, đổi can thiệp theo bảng trước khi pilot.
+
+**Chuỗi kiểm soát tin cậy cho `A2`.** Theo dấu lỗi qua ba thời điểm cho thấy lỗ hổng nằm **sau** khi Snoop trả lời: Snoop đã có thể kèm mốc bài giảng làm căn cứ, nhưng người học không báo sai được cho từng câu. Phiếu chấm theo ngày cho biết mức hài lòng chung, không chỉ ra câu nào cần sửa. Vì vậy can thiệp chính là đường báo lỗi có người nhận, thay vì chỉ sửa prompt.
 
 ## 4. Workflow trước và sau
 
-*(Lê Văn Hoàng phụ trách — đã có bản nháp trên nhánh `levanhoang`, sẽ merge vào `main`)*
+AS-IS dựa trên hai nguồn:
+- **Day 20:** lượt dùng thử của nhóm, có ảnh chụp một lượt hỏi Snoop do Lê Văn Hoàng thực hiện.
+- **12/12/2026:** đọc chữ hiển thị và nút bấm dành cho người học trong mã giao diện công khai của Preclass, không đăng nhập. Cách này cho biết app có gì, không cho biết người học dùng ra sao; một số phần có thể chưa bật cho mọi lớp.
+
+### `W1` · Viết một ý trong Sổ hiểu bài
+
+| Mục | AS-IS | TO-BE |
+|---|---|---|
+| Bắt đầu | Người học mở tab Sổ hiểu bài, nằm cạnh tab Trao đổi và có số ý đã viết (ví dụ `0/3`) | Giữ nguyên |
+| Bước 1 | Chọn một ý soạn sẵn; có thể nghe lại đoạn giảng | Giữ nguyên; lời mời viết ghi rõ: "Trợ giảng sẽ chữa 3 ý ở đầu buổi lớp, không nêu tên" |
+| Bước 2 | Đọc câu hỏi gợi, viết 1–3 câu bằng lời của mình. **Điểm nghẽn:** 88/113 người mở Sổ không qua bước này (kỳ 17–30/11) | Giữ nguyên cách viết; **người học chọn có cho dùng ý ở lớp hay không** |
+| Bước 3 | Bấm nhờ Snoop nhận xét (từ 15 ký tự, có giới hạn lượt mỗi ngày) | Giữ nguyên |
+| Bước 4 | Tự quyết có sửa lại không | Giữ nguyên; thêm nút báo nhận xét chưa đúng |
+| Sau khi viết | Không thấy việc nào dùng lại ý đã viết ở lớp | **Trước buổi lớp, trợ giảng đọc các ý được phép dùng, chọn 3 ý và chữa trong 5 phút đầu giờ** |
+| Kết thúc | Có ít nhất một ý do người học viết được lưu | Giữ nguyên để so trước–sau |
+| Bàn giao | Không thấy bước chuyển cho trợ giảng | App gửi các ý được phép dùng cho trợ giảng trước buổi lớp 1 ngày. Không đủ 3 ý thì chữa số ý có được |
+| Đường lui | Hết lượt nhận xét thì bài viết vẫn được lưu | Snoop lỗi: ý vẫn được lưu, trợ giảng vẫn chọn được để chữa |
+
+### `W2` · Hỏi Snoop khi xem video
+
+| Mục | AS-IS | TO-BE |
+|---|---|---|
+| Bắt đầu | Người học gửi câu hỏi tại một vị trí trong video | Giữ nguyên |
+| Bước 1 | Snoop trả lời theo bài giảng. Lượt quan sát được có kèm 5 mốc thời gian để bấm nghe lại; chưa kiểm có phải câu nào cũng có | Mọi câu trả lời đều phải kèm mốc; không có căn cứ thì nói rõ |
+| Bước 2 | Người học tự đánh giá đúng sai | Giữ nguyên; người học mở mốc căn cứ để đối chiếu |
+| Bước 3 | Câu trả lời lệch: hỏi lại hoặc bỏ qua. Không có nút báo sai cho từng câu. **Điểm nghẽn** | **Bấm "Câu trả lời chưa đúng"; câu hỏi chuyển cho trợ giảng** |
+| Kết thúc | Người học nhận câu trả lời cho câu đã hỏi | Giữ nguyên; người học xác nhận đã được giải đáp, hoặc trợ giảng đã phản hồi |
+| Bàn giao | Phần giới thiệu Snoop ghi câu vượt phạm vi bài được đánh dấu để giảng viên xem lại; không thấy hạn hay phản hồi cho người hỏi | Theo bảng bàn giao ở mục 5 |
+| Đường lui | Không rõ | Xem lại đoạn giảng và mang câu hỏi lên lớp |
+
+### Ranh giới người và AI
+
+| Việc | Ai làm | Ai quyết định cuối |
+|---|---|---|
+| Viết ý trong Sổ | Người học. Snoop **không** viết hộ, kể cả khi được yêu cầu | Người học |
+| Chọn và chữa 3 ý ở lớp | Trợ giảng. Snoop **không** tự chọn | Trợ giảng |
+| Nhận xét ý đã viết | Snoop tạo nhận xét tham khảo | Người học chọn sửa hay giữ |
+| Trả lời câu hỏi về bài | Snoop, trong phạm vi bài giảng | Trợ giảng, khi có báo lỗi |
+| Kết luận câu trả lời đúng hay sai | Trợ giảng | Trợ giảng; hỏi giảng viên nếu chưa chắc |
+| Tạm tắt Snoop ở một phần bài | Đội sản phẩm thao tác | Người phụ trách sản phẩm Preclass |
 
 ## 5. Kiểm soát và bàn giao
 
-*(Lê Văn Hoàng phụ trách — đã có bản nháp trên nhánh `levanhoang`, sẽ merge vào `main`)*
+Các owner dưới đây là vai trò đề xuất, **cần Preclass xác nhận**. Nhóm HHH không vận hành app.
+
+| Thời điểm | Kiểm soát | Owner | Dấu hiệu theo dõi |
+|---|---|---|---|
+| Trước khi Snoop xử lý | Chỉ dùng bài giảng đang có hiệu lực của đúng ngày học. Tách câu hỏi khái niệm khỏi câu giải thích quiz. Thiếu ngữ cảnh thì hỏi lại. | Đội sản phẩm | Số câu thiếu vị trí hoặc mã bài |
+| Khi có câu trả lời | Phải kèm mốc bài giảng làm căn cứ. Không có căn cứ thì nói chưa đủ căn cứ và mời chuyển trợ giảng. Không đưa đáp án bài chưa nộp. | Đội sản phẩm | `M1` trên mẫu kiểm |
+| Sau khi dùng | Người học báo lỗi; trợ giảng kiểm mẫu hằng tuần và gắn loại lỗi. | Trợ giảng trực | `M3`; số lỗi lặp cùng loại |
+
+### Bàn giao cho trợ giảng
+
+| Mục | Quy định đề xuất |
+|---|---|
+| Khi nào chuyển | Người học bấm báo lỗi, hoặc Snoop không đủ căn cứ và người học đồng ý chuyển |
+| Ai chuyển, ai nhận | App chuyển; trợ giảng trực nhận |
+| Thông tin tối thiểu | Câu hỏi, câu trả lời của Snoop, bài và vị trí video, lý do báo. Không hiện tên hoặc thông tin liên hệ; app trả lời về đúng tài khoản đã hỏi. |
+| Hạn phản hồi | Trong 1 ngày làm việc, hoặc trước buổi lớp của bài đó nếu buổi lớp đến sớm hơn |
+| Quá hạn | Chuyển trưởng nhóm trợ giảng; câu hỏi vào danh sách giải đáp đầu buổi lớp |
+| Đóng lỗi | Trợ giảng ghi kết luận, gửi câu trả lời đã sửa cho người hỏi |
+| Lỗi lặp | Từ 3 lỗi cùng loại ở một phần bài trong 7 ngày: tắt Snoop ở phần đó, hiện đường hỏi trợ giảng, chỉ mở lại khi kiểm lại đạt |
+| Lỗi nghiêm trọng | Chỉ 1 ca cũng tắt ngay ở phần bài đó |
+
+**Lỗi nghiêm trọng:** Snoop khẳng định chắc chắn điều trái với bài giảng, hoặc đưa đáp án của bài chưa nộp.
+
+### Thử thiết kế với ba ca giả định
+
+| Ca | Đi qua quy trình mới | Người chịu trách nhiệm cuối |
+|---|---|---|
+| **Chuẩn:** người học mở Sổ sau khi xem video | Người học viết 1–3 câu → Snoop nhận xét → người học sửa và cho phép dùng → trợ giảng chọn chữa ở lớp | Người học với ý viết; trợ giảng với phần chữa |
+| **Thiếu dữ liệu:** câu hỏi không gắn với bài hay vị trí nào | Snoop hỏi lại đang nói tới phần nào → vẫn thiếu thì báo chưa đủ căn cứ → chuyển trợ giảng nếu người học đồng ý | Trợ giảng trực |
+| **Sai nhưng nghe hợp lý:** Snoop giải thích trôi chảy nhưng trái bài giảng | Người học mở căn cứ và báo lỗi → trợ giảng xác nhận → tắt Snoop ở phần bài → gửi câu đã sửa | Trợ giảng trực; người phụ trách sản phẩm quyết định mở lại |
+
+**Lỗ hổng còn lại:** ở ca thứ ba, người học có thể không nhận ra lỗi. Vì vậy trợ giảng vẫn kiểm mẫu ngẫu nhiên hằng tuần, không chỉ đọc các ca được báo.
 
 ## 6. Lộ trình 30–60–90 ngày
 
-*(Lê Văn Hoàng phụ trách — đã có bản nháp trên nhánh `levanhoang`, sẽ merge vào `main`)*
+Ngày 0 là ngày Preclass đồng ý thử. Phạm vi thử: một lớp, các bài lớp đó học trong thời gian pilot. Người quyết định ở cả ba mốc là người phụ trách sản phẩm Preclass *(cần xác nhận)*.
+
+| Mốc | Việc phải xong | Phụ trách | Dữ liệu cần xem | Điều kiện qua | Nếu không qua |
+|---|---|---|---|---|---|
+| **Ngày 30** · Nền và baseline | Chốt nguyên nhân `A1`. Đo baseline `M1`, `M4`; đo lại `M2` trên giao diện hiện tại, đối chiếu 25/113 = 22,1%. Cử trợ giảng nhận lỗi. Chạy thử đường báo lỗi. | Nhóm HHH chẩn đoán và đo; đội sản phẩm dựng; trợ giảng nhận lỗi | Ghi chú phỏng vấn; mẫu ngẫu nhiên 50 câu trả lời; số người mở và viết | Đủ baseline; có người nhận lỗi; báo lỗi thử đi trọn tuyến | Không mở pilot. Thiếu người nhận lỗi thì chỉ thử `W1`, chưa đổi `W2`. |
+| **Ngày 60** · Pilot nhỏ | Trợ giảng chữa 3 ý đầu mỗi buổi lớp. Bật lời mời viết mới và nút báo lỗi ở phạm vi thử. Kiểm mẫu hằng tuần. | Đội sản phẩm; trợ giảng trực | `M1`–`M4` của pilot | 0 lỗi nghiêm trọng chưa xử lý; `M1` ≥ 85%; `M3` ≥ 90% (nếu có báo lỗi); `M2` > 22,1%; `M4` không giảm quá 5 điểm % | `M1` hoặc `M3` thấp: thu hẹp phạm vi, sửa rồi đo lại. Có lỗi nghiêm trọng: tắt Snoop ở phần bài đó. `M2` không tăng hoặc `M4` giảm quá 5 điểm %: quay lại bảng ADKAR và đổi can thiệp `W1`. |
+| **Ngày 90** · Quyết định | So trước–sau cùng định nghĩa. Chốt người vận hành. | Người phụ trách sản phẩm; nhóm HHH tổng hợp | `M1`–`M4`; tải công việc của trợ giảng | Giữ điều kiện ngày 60; `M2` ≥ 32,1% (baseline + 10 điểm %) trên ít nhất 30 người mở Sổ; `M4` không giảm; có người vận hành | Chất lượng đạt nhưng `M2` chưa đạt: sửa thêm một vòng 30 ngày. Vẫn không đạt: dừng phần chữa ý ở lớp, trở về Sổ hiện tại. Không có người vận hành: không mở rộng. `M1`, `M3` hoặc `M4` tụt ngưỡng: không mở rộng, giữ một lớp để sửa rồi kiểm lại sau 30 ngày. Có lỗi nghiêm trọng: tắt Snoop ở phần bài đó. |
+
+**Cách so trước–sau**
+- Mỗi kỳ chấm `M1` trên 50 câu chọn ngẫu nhiên, cùng một bộ tiêu chí.
+- Cần ít nhất 30 người mở Sổ mới kết luận về `M2`. Chưa đủ thì kéo dài kỳ đo, không kết luận.
+- Con số 22,1% đo ở kỳ 17–30/11, khi giao diện có thể khác. Nếu `M2` đo lại ở Ngày 30 khác 22,1%, dùng số đo lại làm baseline; mốc Ngày 60 là cao hơn baseline đó và Ngày 90 là cộng 10 điểm %.
+- Trước và sau là các bài học khác nhau, nên độ khó có thể làm lệch kết quả. Nếu được, so thêm với một lớp học cùng bài nhưng chưa bật thay đổi.
+- Không có báo lỗi nào thì `M3` ghi "không có mẫu", không ghi 0% hay 100%. Khi đó dựa vào `M1` và kiểm xem người học có thấy nút báo lỗi không.
+
+**Ưu tiên khi số trái chiều:** lỗi nghiêm trọng, rồi `M1` và `M3`, rồi `M4`, sau cùng mới tới `M2`. Nhiều người viết hơn không bù được cho câu trả lời sai.
 
 ## 7. Khối B · Đo lường và quyết định
 
