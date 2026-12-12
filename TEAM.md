@@ -17,8 +17,8 @@
 
 ### NguyenQuangHuy-2A202603768
 
-- **Công việc đã làm:** Xác nhận quyền sử dụng lại số tổng hợp Day 20 với giảng viên, mời collaborator, khởi tạo khung `report/dashboard-v2.md` và `report/decision-memo.md`; thiết kế Khối B (`M1`–`M4` đủ 2 cấp sản phẩm & workflow kèm công thức, baseline/kế hoạch đo, ngưỡng, dữ liệu đo, owner, hành động khi xấu) và luật quyết định Tiếp tục/Sửa/Dừng; viết `report/decision-memo.md` đủ 5 ý kèm khai báo AI; cập nhật `TEAM.md` và thêm liên kết bài nộp vào `README.md`.
-- **Minh chứng:** `report/dashboard-v2.md` (Mục 7), `report/decision-memo.md`, `TEAM.md`, `README.md`, nhánh `nguyenquanghuy`.
+- **Công việc đã làm:** Xác nhận quyền sử dụng lại số tổng hợp Day 20 với giảng viên, mời collaborator, khởi tạo `report/dashboard-v2.md` và `report/decision-memo.md`; thiết kế Khối B (`M1`–`M4` đủ 2 cấp sản phẩm & workflow kèm công thức, baseline/kế hoạch đo, ngưỡng, dữ liệu đo, owner, hành động khi xấu) và luật quyết định Tiếp tục/Sửa/Dừng; đồng bộ lại Khối B và viết `report/decision-memo.md` đủ 5 ý kèm khai báo AI khớp với Mục 1–6 sau khi ghép bài của 3 thành viên; cập nhật `TEAM.md` và thêm liên kết bài nộp vào `README.md`.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 7), `report/decision-memo.md`, `TEAM.md`, `README.md`.
 - **Điều đã học:** Biết cách gắn từng nguyên nhân gốc (`A#`) với chỉ số cấp sản phẩm và cấp workflow (`M#`) có công thức tái kiểm được, ưu tiên ngưỡng rủi ro/chất lượng cao hơn mức sử dụng khi ra quyết định, và tách rõ đề xuất có điều kiện khi chưa có dữ liệu pilot.
 
 ### DoMinhHieu-2A202603402
