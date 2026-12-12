@@ -31,9 +31,11 @@ Nhóm đề xuất **SỬA (chuẩn bị nền 30 ngày trước khi pilot 1 l�
 - Các chỉ số tin cậy và chất lượng (`M1`, `M3`, `M4`) hiện đều **`Chưa đo`** và chưa có trợ giảng trực xác nhận nhận tuyến báo lỗi. Theo luật ưu tiên của dashboard (`Lỗi nghiêm trọng → M1 & M3 → M4 → M2`), không được mở rộng chỉ dựa trên kỳ vọng tăng `M2`.
 - **Điều kiện chuyển sang Tiếp tục pilot (mốc Ngày 30):** chốt `A1` bằng phỏng vấn, đo xong baseline `M1` (mẫu 50 câu), `M2` (`25/113 = 22,1%` hoặc đo lại cùng định nghĩa), `M4` (mẫu 30 ý), có trợ giảng trực xác nhận và tuyến báo lỗi thử đi trọn.
 - **Điều kiện chuyển sang Mở rộng (mốc Ngày 90):** `0` lỗi nghiêm trọng chưa xử lý, `M1 ≥ 85%`, `M3 ≥ 90%` *(nếu có mẫu)*, `M4` không giảm so với baseline, `M2 ≥ 32,1%` *(tăng `≥ 10 điểm %` trên `≥ 30` học viên mở Sổ)*, và có owner vận hành chính thức.
-- **Điều kiện chuyển sang Dừng:** có `≥ 1` lỗi nghiêm trọng *(tắt ngay Snoop ở phần bài đó)*, hoặc `≥ 3` lỗi cùng loại trong 7 ngày ở 1 phần bài, hoặc đến Ngày 90 `M2` vẫn không đạt sau 1 vòng sửa *(gỡ câu gợi mở, quay về Sổ hiện tại)*.
+- **Điều kiện chuyển sang Dừng:** có `≥ 1` lỗi nghiêm trọng, hoặc `≥ 3` lỗi cùng loại trong 7 ngày ở 1 phần bài *(đường lui: tắt ngay Snoop ở phần bài lỗi, chuyển sang hỏi trợ giảng trực và gửi câu đính chính cho người hỏi; chỉ mở lại sau khi kiểm mẫu đạt `M1 ≥ 85%` và `0` lỗi nghiêm trọng)*; hoặc đến Ngày 90 `M2` vẫn không đạt sau 1 vòng sửa *(gỡ 3 câu gợi mở, quay về Sổ hiện tại và lưu tổng kết nguyên nhân)*.
 
 ## 5. Việc tiếp theo
+
+*(Quy ước: `Ngày 0` là ngày Preclass duyệt thử; thay bằng ngày dương lịch cụ thể khi chốt lịch triển khai.)*
 
 | Việc cần làm | Người phụ trách | Thời hạn | Cách kiểm lại & điều kiện đổi quyết định |
 |---|---|---|---|
