@@ -23,9 +23,9 @@
 
 ### DoMinhHieu-2A202603402
 
-- **Công việc đã làm** — Dùng Codex hỗ trợ soạn phạm vi W1–W2, quét năm vùng, lập hai giả thuyết và năm câu hỏi phỏng vấn. Kiểm lại số tổng hợp từ các bảng Day 20 và đối chiếu Khối A với Khối B và memo. Chưa có kết quả phỏng vấn.
-- **Minh chứng** — [Dashboard mục 1–2](report/dashboard-v2.md), nhánh `minhiuss`, issue #2. Khi rà A1 → M2/M4 → memo, phát hiện bản thiết kế của Hoàng đã chuyển sang chữa ý ở lớp, còn Khối B và memo trên main vẫn đề xuất thêm câu gợi. Cần đồng bộ can thiệp và phương án dừng trước khi nộp.
-- **Điều đã học** — 88 người không lưu ý giúp khoanh vùng bước cần kiểm tra. Muốn phân biệt thiếu động lực với khó bắt đầu viết, cần hỏi về lần mở Sổ cụ thể. Bốn lượt hỏi video có kỳ quan sát khác nên không thể dùng để giải thích 88 trường hợp này.
+- **Công việc đã làm** — Dùng Codex hỗ trợ soạn phạm vi W1–W2, quét năm vùng, lập hai giả thuyết và năm câu hỏi phỏng vấn. Kiểm lại số tổng hợp từ các bảng Day 20 và đối chiếu Khối A với Khối B và memo. Phỏng vấn một học viên (ghi chú `N1`, ẩn danh) và đối chiếu với bảng ADKAR của `A1`; tổng hợp `N2` của Huy vào mục 2.
+- **Minh chứng** — [Dashboard mục 1–2](report/dashboard-v2.md), nhánh `minhiuss`, issue #2. Ghi chú phỏng vấn `N1`, `N2` ở mục 2. Khi rà A1 → M2/M4 → memo, phát hiện Khối B và memo còn đề xuất thêm câu gợi trong khi mục 3–6 đã chuyển sang chữa ý ở lớp; báo nhóm và Huy đã đồng bộ lại (commit `a691ed9`).
+- **Điều đã học** — 88 người không lưu ý giúp khoanh vùng bước cần kiểm tra. Muốn phân biệt thiếu động lực với khó bắt đầu viết, cần hỏi về lần mở Sổ cụ thể. Bốn lượt hỏi video có kỳ quan sát khác nên không thể dùng để giải thích 88 trường hợp này. `N1` (Knowledge) và `N2` (Desire) chỉ về hai bậc khác nhau, nên chưa đủ để đổi can thiệp: cần thêm ca thứ ba thay vì chọn theo một ca.
 
 ### LeVanHoang-2A202603357
 

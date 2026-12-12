@@ -40,7 +40,7 @@ Nhóm đề xuất **SỬA (chuẩn bị nền 30 ngày trước khi pilot 1 l�
 | Việc cần làm | Người phụ trách | Thời hạn | Cách kiểm lại & điều kiện đổi quyết định |
 |---|---|---|---|
 | Xin duyệt phạm vi thử 1 lớp & xác nhận owner phía Preclass | Nhóm HHH đề xuất; Người phụ trách sản phẩm Preclass duyệt *(cần xác nhận)* | Trước Ngày 0 | Có xác nhận phạm vi pilot và danh sách owner; không duyệt thì dừng kế hoạch triển khai. |
-| Hoàn tất 2 ca phỏng vấn còn lại (`N2`, `N3`) & chốt bậc ADKAR (`Desire` vs `Knowledge`) cho `A1` | Nhóm HHH (Huy, Hoàng gửi ghi chú ẩn danh; Hiếu tổng hợp) | Ngày 0–10 | Bảng phỏng vấn đủ 3/3 ghi chú ẩn danh ở Mục 2 Dashboard; nếu `N2` hoặc `N3` cũng vướng chọn dạng ý như `N1` thì đổi can thiệp `W1` sang bậc Knowledge (thêm 1 ví dụ ngắn) trước khi dựng. |
+| Hoàn tất ca phỏng vấn còn lại (`N3`; đã có `N1` Knowledge, `N2` Desire) & chốt bậc ADKAR (`Desire` vs `Knowledge`) cho `A1` | Nhóm HHH (Huy, Hoàng gửi ghi chú ẩn danh; Hiếu tổng hợp) | Ngày 0–10 | Bảng phỏng vấn đủ 3/3 ghi chú ẩn danh ở Mục 2 Dashboard; nếu `N3` cũng vướng chọn dạng ý như `N1` thì đổi can thiệp `W1` sang bậc Knowledge (thêm 1 ví dụ ngắn) trước khi dựng. |
 | Chấm baseline `M1` (50 câu ngẫu nhiên), `M4` (30 ý mẫu) và đo lại baseline `M2` trên giao diện hiện tại | Trợ giảng trực & Nhóm HHH *(cần xác nhận)* | Ngày 10–25 | Phiếu chấm mẫu đủ mẫu số, công thức khớp Khối B (`M1`–`M4`); cập nhật baseline `M2` nếu khác `22,1%`. |
 | Cử trợ giảng trực nhận lỗi & chạy thử 1 ca báo lỗi trọn tuyến (`W2`) | Đội sản phẩm Preclass & Trợ giảng trực *(cần xác nhận)* | Ngày 25–30 | Ca thử đi trọn từ người học đến trợ giảng và đóng đúng hạn (tách khỏi số liệu thật); thiếu người nhận lỗi thì chỉ pilot `W1`, chưa đổi `W2`. |
 
