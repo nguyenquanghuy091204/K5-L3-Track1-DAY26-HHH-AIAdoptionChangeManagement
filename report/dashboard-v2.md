@@ -38,7 +38,15 @@ Theo phần rà giao diện công khai của nhóm ngày 12/12/2026, Sổ đã c
 
 **Cách phân biệt.** Người học cũng có thể muốn viết nhưng chưa biết một ý đạt yêu cầu trông thế nào. Nếu họ mô tả khó khăn này, thử cho xem một ví dụ ngắn. Nếu họ nêu việc không thấy ích lợi, thử mời họ cho phép trợ giảng chữa ý ẩn danh đầu giờ. Đo lại **M2** trên giao diện hiện tại và theo dõi **M4** để phát hiện viết đối phó. Nếu lời kể phân tán, giữ A1 ở mức giả thuyết và quan sát thêm trước khi chọn can thiệp.
 
-**Phỏng vấn dự kiến ngày 0–10 · chưa có ghi chú thực tế.** Hiếu, Huy và Hoàng mỗi người hỏi một học viên đã mở Sổ nhưng chưa lưu ý. Xin phép trước khi ghi, chỉ tổng hợp vai trò, bối cảnh, bước dừng và lý do do người học tự nêu. Ba trường hợp giúp phân biệt giả thuyết, không dùng để ước lượng tỷ lệ.
+**Phỏng vấn · 1/3 ghi chú.** Hiếu, Huy và Hoàng mỗi người hỏi một học viên đã mở Sổ nhưng chưa lưu ý. Xin phép trước khi ghi, chỉ tổng hợp vai trò, bối cảnh, bước dừng và lý do do người học tự nêu. Ba trường hợp giúp phân biệt giả thuyết, không dùng để ước lượng tỷ lệ.
+
+| Ghi chú | Bối cảnh | Bước dừng | Lý do người học tự nêu | Bậc ADKAR gợi ý |
+|---|---|---|---|---|
+| **N1** · Hiếu hỏi, 12/12/2026 | Học viên AI20K, vừa xem đoạn về đánh giá câu trả lời của AI, mở Sổ để ghi chỗ mình hay lẫn (câu nghe hợp lý với câu có căn cứ). Thấy câu hỏi gợi, ô "Theo mình thì…" và dòng "1–3 câu là đủ". | Đã chọn ý, nghe lại đoạn giảng, gõ được nửa câu rồi xóa vì thấy chung chung; chuyển sang quiz. | Phân vân nên giải thích lại khái niệm hay lấy một câu AI trả lời sai rồi chỉ ra chỗ sai; còn khoảng 10 phút. Định tối quay lại nhưng quên mở Sổ, chỉ ghi một dòng vào điện thoại. | **Knowledge** (chưa biết một ý đạt yêu cầu trông thế nào). Có muốn viết, nên không khớp Desire. |
+| **N2** · Huy | *Chưa có* | | | |
+| **N3** · Hoàng | *Chưa có* | | | |
+
+**N1 nói gì về A1.** Ca này đi ngược giả thuyết Desire: người học có lý do để viết, nhưng dừng ở chỗ chọn dạng ý, đúng dòng Knowledge ("Không thấy ví dụ một ý đạt yêu cầu"). Thời gian ngắn và không có lời nhắc quay lại cũng góp phần. Một ca chưa đủ để đổi can thiệp. Nếu N2 hoặc N3 cũng dừng ở chọn dạng ý, đổi bậc chọn sang Knowledge và thêm một ví dụ ngắn trước khi pilot; nếu cả hai nêu không thấy ích lợi, giữ Desire.
 
 1. Lần gần nhất mở Sổ, bạn đang học phần nào và định làm gì?
 2. Bạn thấy gì trên màn hình lúc đó?
