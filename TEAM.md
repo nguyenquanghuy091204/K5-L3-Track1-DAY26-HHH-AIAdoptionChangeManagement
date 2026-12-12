@@ -2,28 +2,31 @@
 
 **Bắt buộc:** giữ tệp `TEAM.md` ở thư mục gốc của fork nộp bài. Liệt kê đầy đủ mọi thành viên, **bao gồm nhóm trưởng**. Thêm hoặc bớt dòng cho đúng số người thực tế; không để dòng điền mẫu trong bản nộp.
 
-- **Tên nhóm:** …
-- **Nhóm trưởng:** …
+- **Tên nhóm:** HHH
+- **Nhóm trưởng:** Nguyễn Quang Huy
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 |---:|---|---|---|---|
-| 1 | … | … | Nhóm trưởng | … |
-| 2 | … | … | … | … |
+| 1 | Nguyễn Quang Huy | 2A202603768 | Nhóm trưởng (Điều phối, Đo lường & Quyết định) | Setup repo & khung file, điều phối chốt phạm vi, thiết kế Khối B (`M1`–`M4`) & luật quyết định, viết `report/decision-memo.md`, tổng hợp `TEAM.md`/`README.md`, merge và nộp bài |
+| 2 | Đỗ Minh Hiếu | 2A202603402 | Thành viên (Phạm vi, Chẩn đoán & QA bằng chứng) | Khóa phạm vi (`W1`, `W2`), mô tả triệu chứng, quét 5 vùng, chốt nguyên nhân gốc `A1`–`A2`, soạn câu hỏi phỏng vấn, QA số liệu/ẩn danh và phản biện chéo |
+| 3 | Lê Văn Hoàng | 2A202603357 | Thành viên (Workflow & Thiết kế can thiệp) | Chọn framework (ADKAR, Chuỗi kiểm soát tin cậy), Khối A, dựng AS-IS/TO-BE (`W1`, `W2`), ranh giới người–AI, kiểm soát 3 thời điểm, bàn giao và lộ trình 30–60–90 ngày |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
-Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Ghi việc thực tế đã làm, không chỉ chép lại phân công ban đầu. Không cần tạo tệp riêng cho từng người.
+### NguyenQuangHuy-2A202603768
 
-### HoVaTen-MSSV
+- **Công việc đã làm:** Xác nhận quyền sử dụng lại số tổng hợp Day 20 với giảng viên, mời collaborator, khởi tạo khung `report/dashboard-v2.md` và `report/decision-memo.md`; thiết kế Khối B (`M1`–`M4` đủ 2 cấp sản phẩm & workflow kèm công thức, baseline/kế hoạch đo, ngưỡng, dữ liệu đo, owner, hành động khi xấu) và luật quyết định Tiếp tục/Sửa/Dừng; viết `report/decision-memo.md` đủ 5 ý kèm khai báo AI; cập nhật `TEAM.md` và thêm liên kết bài nộp vào `README.md`.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 7), `report/decision-memo.md`, `TEAM.md`, `README.md`, nhánh `nguyenquanghuy`.
+- **Điều đã học:** Biết cách gắn từng nguyên nhân gốc (`A#`) với chỉ số cấp sản phẩm và cấp workflow (`M#`) có công thức tái kiểm được, ưu tiên ngưỡng rủi ro/chất lượng cao hơn mức sử dụng khi ra quyết định, và tách rõ đề xuất có điều kiện khi chưa có dữ liệu pilot.
 
-- **Công việc đã làm:** …
-- **Minh chứng:** … *(tệp, mục trong dashboard/memo hoặc commit nếu có)*
-- **Điều đã học:** …
+### DoMinhHieu-2A202603402
+
+*(Đỗ Minh Hiếu tự điền việc thực tế đã làm, minh chứng và điều đã học trên nhánh `minhiuss` trước khi merge vào `main`.)*
 
 ### LeVanHoang-2A202603357
 
 - **Công việc đã làm:** phụ trách phần thiết kế can thiệp: chọn ADKAR và Chuỗi kiểm soát tin cậy, dựng AS-IS/TO-BE cho `W1` và `W2`, ranh giới người–AI, kiểm soát ba thời điểm, tuyến bàn giao và lộ trình 30–60–90. Có dùng Claude Code để soạn và rà bản nháp theo rubric.
-- **Minh chứng:** `report/dashboard-v2.md` mục 3–6, nhánh `levanhoang`.
+- **Minh chứng:** `report/dashboard-v2.md` mục 3–6; commit `0f145b4` và các commit sau trên nhánh `levanhoang`; lượt dùng thử Preclass ở Day 20 (ảnh `work/img/snoop-1.png` trong repo Day 20) làm căn cứ dựng AS-IS `W2`.
 - **Điều đã học:** cùng một triệu chứng có thể đến từ nhiều nguyên nhân, nên cần xác định bậc đang vướng trước khi chọn can thiệp; đường báo lỗi chỉ có tác dụng khi có người nhận và hạn phản hồi.
